@@ -17,7 +17,7 @@ def detect_outliers_iqr(df):
         lower = Q1 - 1.5 * IQR
         upper = Q3 + 1.5 * IQR
 
-        mask = (df[col] < lower) | (df[col] > upper) # sert à identifier les valeurs qui sont au-dessous ou au-dessus des limites calculées.
+        mask = df[col].notna() & ((df[col] < lower) | (df[col] > upper)) # sert à identifier les valeurs qui sont au-dessous ou au-dessus des limites calculées.
 
         outliers[col] = df[mask]
 
