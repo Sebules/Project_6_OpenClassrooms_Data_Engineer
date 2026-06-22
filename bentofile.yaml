@@ -1,0 +1,11 @@
+service: "service:PredictionEmissionConsommation"
+labels:
+  owner: sebastien
+  project: batiments_prediction_seattle
+include:
+  - "*.py"
+python:
+  packages:
+    - scikit-learn
+    - numpy
+    - pandas
