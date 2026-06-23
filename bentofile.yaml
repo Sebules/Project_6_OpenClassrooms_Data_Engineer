@@ -3,9 +3,16 @@ labels:
   owner: sebastien
   project: batiments_prediction_seattle
 include:
-  - "*.py"
+  - "service.py"
+  - "random_forest_model_consommation.joblib"
+  - "random_forest_model_emissions.joblib"
+  - "feature_names.json"
 python:
+  requirements_txt: "requirements.txt"
   packages:
-    - scikit-learn
-    - numpy
-    - pandas
+    - "scikit-learn"
+    - "numpy"
+    - "pandas"
+    - "bentoml"
+    - "pydantic"
+    - "datetime"
