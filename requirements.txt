@@ -29,7 +29,7 @@ attrs==26.1.0
     #   aiohttp
     #   bentoml
     #   cattrs
-bentoml==1.4.38
+bentoml==1.4.39
     # via projet-6 (pyproject.toml)
 cattrs==23.1.2
     # via bentoml
