@@ -9,10 +9,10 @@ include:
   - "feature_names.json"
 python:
   requirements_txt: "requirements.txt"
-  packages:
-    - "scikit-learn"
-    - "numpy"
-    - "pandas"
-    - "bentoml"
-    - "pydantic"
-    - "datetime"
+  #packages:
+    #- "scikit-learn"
+    #- "numpy"
+    #- "pandas"
+    #- "bentoml"
+    #- "pydantic"
+    #- "datetime"

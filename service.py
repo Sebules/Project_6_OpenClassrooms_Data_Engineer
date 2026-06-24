@@ -85,8 +85,8 @@ class PredictionResponse(BaseModel):
     
 @bentoml.service()
 class PredictionEmissionConsommation:
-    emission_regressor = bentoml.models.BentoModel("estimation_emissions_co2:zjwviuln72qmtnhq")
-    consommation_regressor = bentoml.models.BentoModel("estimation_consommation_energie:zk5sh73n72fpbnhq")
+    emission_regressor = bentoml.models.BentoModel("estimation_emissions_co2:2xrjetlqboyxfnhq")
+    consommation_regressor = bentoml.models.BentoModel("estimation_consommation_energie:2zb7w6dqbo4plnhq")
 
     def __init__(self):
         self.emission = bentoml.sklearn.load_model(self.emission_regressor)
